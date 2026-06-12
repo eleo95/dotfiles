@@ -1,0 +1,30 @@
+{
+  "name": "Node.js & TypeScript Dev Container",
+  "build": {
+    "dockerfile": "Dockerfile",
+    "args": {
+      // Puedes cambiar este valor a "18", "20", "24", etc.
+      "NODE_VERSION": "22" 
+    }
+  },
+  "customizations": {
+    "vscode": {
+      "settings": {
+        "js.validate.enable": true,
+        "ts.validate.enable": true,
+        "editor.formatOnSave": true,
+        "editor.defaultFormatter": "esbenp.prettier-vscode"
+      },
+      "extensions": [
+        "dbaeumer.vscode-eslint",
+        "esbenp.prettier-vscode",
+        "ms-vscode.vscode-typescript-next",
+        "christian-kohler.path-intellisense"
+      ]
+    }
+  },
+  // "forwardPorts": [3000, 9229],
+//   "postCreateCommand": "npm install",
+  // Cambiado a devuser para que los archivos creados en VS Code te pertenezcan a ti y no a root
+  "remoteUser": "devuser"
+}
